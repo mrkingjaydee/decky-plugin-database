@@ -398,3 +398,6 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/custom-loader-shuffle"]
+	path = plugins/custom-loader-shuffle
+	url = https://github.com/mrkingjaydee/custom-loader-shuffle.git
